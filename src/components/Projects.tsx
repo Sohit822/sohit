@@ -27,14 +27,14 @@ const Projects = () => {
       y: 0,
       opacity: 1,
       transition: {
-        type: "spring",
+        type: "spring" as const,
         stiffness: 100
       }
     }
   };
 
   const getTechnologyIcon = (tech: string) => {
-    const icons: { [key: string]: JSX.Element } = {
+    const icons: { [key: string]: React.ReactElement } = {
       'React': <FaReact className="text-blue-400" />,
       'TypeScript': <SiTypescript className="text-blue-600" />,
       'JavaScript': <FaReact className="text-yellow-400" />,

@@ -22,7 +22,7 @@ const Education = () => {
       x: 0,
       opacity: 1,
       transition: {
-        type: "spring",
+        type: "spring" as const,
         stiffness: 100
       }
     }
@@ -34,7 +34,7 @@ const Education = () => {
       scaleY: 1,
       transition: {
         duration: 1,
-        ease: "easeInOut"
+        ease: "easeInOut" as const
       }
     }
   };
